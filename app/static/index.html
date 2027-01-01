@@ -5,7 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <!-- Google Analytics (GA4) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VS2SGFN126"></script>
+  <script>
+const liveSite = location.protocol === 'https:' && ['stevehof.com','www.stevehof.com'].includes(location.hostname);
+if(liveSite){const tag=document.createElement('script');tag.async=true;tag.src='https://www.googletagmanager.com/gtag/js?id=G-VS2SGFN126';document.head.append(tag)}
+</script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -38,51 +41,9 @@
 }
   </script>
 
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What do you tutor?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "I tutor statistics, math, and related courses from Grade 10 through 3rd-year university. Popular UVic courses include STAT 252, PSYC 300 (statistics), and MATH 151."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Where do sessions happen?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "I meet students in person at the UVic Library in Victoria, BC, and I also offer online sessions."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is your rate?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "$70 for a 55-minute session."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you have experience supporting students with ADHD?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes — I have special experience working with ADHD and can help with structure, pacing, and building confidence while learning."
-      }
-    }
-  ]
-}
-  </script>
-
-  <title>Steve Hof Tutoring — Statistics, Math & Economics (Victoria, BC)</title>
-  <meta name="description" content="Math & statistics tutoring in Victoria, BC. Specializing in STAT 252, PSYC 300 (statistics), and MATH 151. Meet at UVic Library or online. $70 / 55 mins." />
-
-  <style>
+<title>UVic math and statistics tutoring in Victoria | Steve Hof</title>
+<meta name="description" content="One-on-one tutoring for UVic STAT 252 and MATH 151, 120, 109 and 100. Meet Steve Hof on Zoom. $70 per 55-minute session.">
+<style>
     :root{
       --bg:#0b1220;
       --card:#0f1a33;
@@ -415,7 +376,11 @@
       text-align:center;
       padding:14px 8px;
     }
-  </style>
+  h2{margin-top:0} .tile p,details,p{line-height:1.55} details{padding:10px 0}summary{cursor:pointer;font-weight:bold}
+.tile a,section p a,details a{color:#6ef3c5;text-decoration:underline}
+.grid-3 .tile{min-width:0} .tile p{color:var(--muted)}
+@media(max-width:650px){header{flex-wrap:wrap}.hero h1{font-size:30px}.card{padding:16px}.nav{flex-wrap:wrap}.grid-2{grid-template-columns:1fr}}
+</style>
 </head>
 
 <body>
@@ -423,7 +388,7 @@
     <header>
       <div class="brand">
         <div class="name">Steve Hof Tutoring</div>
-        <div class="tag">Victoria, BC • UVic Library • Online</div>
+        <div class="tag">Victoria, BC • Online via Zoom</div>
       </div>
 
       <nav class="nav">
@@ -435,263 +400,31 @@
     </header>
 
     <section class="hero">
-      <div class="card">
-        <div class="kicker">Math & Statistics tutoring</div>
-        <h1>Math & Statistics Tutoring Victoria, BC</h2>
-        <h2>Clear, structured tutoring for Stats & Math (Grade 10 → Graduate School)</h2>
-        <p>
-          I help students build confidence fast — focusing on the exact skills needed for homework, midterms, and finals.
-          <strong>STAT 252</strong>, <strong>PSYC 300 (statistics)</strong>, and <strong>MATH 151</strong> are the courses I see most.
-        </p>
-        <p>
-          Special experience working with <strong>ADHD</strong> (structure, pacing, and study systems that actually stick).
-        </p>
-
-        <div class="cta-row">
-          <a class="btn btn-primary" href="#contact">Send me a message</a>
-          <a class="btn" href="mailto:steven.hof@icloud.com">Email directly</a>
-        </div>
-      </div>
-
-      <div class="card quick">
-        <div class="pill">
-          <h3>Where</h3>
-          <p>I meet students in person at the <strong>UVic Library</strong>, </p> 
-          <p>online via <strong>Zoom</strong></p>
-          <p>House calls also available (extra fee)</p>
-        </div>
-
-        <div class="pill">
-          <h3>Rate</h3>
-          <p><strong>$70</strong> for a <strong>55-minute</strong> session.</p>
-          <p><strong>$630</strong> for <strong>10</strong> sessions (prepaid)
-        </div>
-
-        <div class="pill">
-          <h3>Cancellation & payment</h3>
-          <p>
-            A minimum of <strong>24 hours notice</strong> is required to cancel.
-            Payment is due <strong>before or immediately after</strong> the session.
-          </p>
-          <p>I accept <strong>e-transfer</strong> and <strong>cash</strong></p>
-        </div>
-      </div>
-    </section>
-
-    <!-- TRUST STRIP -->
-    <section class="trust-strip">
-      <div class="trust-wrap">
-        <div class="trust-item">
-          ⭐⭐⭐⭐⭐ <strong>5-Star Rated</strong>
-        </div>
-
-        <div class="trust-item">
-          📍 In-Person at <strong>UVic Library</strong>
-        </div>
-
-        <div class="trust-item">
-          💲 <strong>$70</strong> / 55-minute session
-        </div>
-
-        <div class="trust-item">
-          📊 Specializing in <strong>Statistics</strong>
-        </div>
-      </div>
-    </section>
-
-    <!-- WHAT I TUTOR -->
-    <section id="what" class="section card section-card">
-      <div class="section-title">
-        <h2>What I tutor</h2>
-        <p>Common courses + what’s in each box</p>
-      </div>
-
-      <div class="grid-3">
-        <div class="tile">
-          <div class="kicker">High school math</div>
-          <h3>Grades 10–12</h3>
-          <ul>
-            <li>Functions & graphing</li>
-            <li>Exponents, radicals, factoring</li>
-            <li>Trigonometry basics</li>
-            <li>Word problems & algebra foundations</li>
-          </ul>
-        </div>
-
-        <div class="tile">
-          <div class="kicker">Statistics</div>
-          <h3>STAT 252 • PSYC 300 (statistics) • more</h3>
-          <ul>
-            <li>Hypothesis tests (z, t, χ²)</li>
-            <li>Confidence intervals</li>
-            <li>ANOVA & regression basics</li>
-            <li>Interpreting outputs & writing conclusions</li>
-          </ul>
-        </div>
-
-        <div class="tile">
-          <div class="kicker">Math</div>
-          <h3>MATH 151 • Calc I • more</h3>
-          <ul>
-            <li>Limits & continuity</li>
-            <li>Derivatives & applications</li>
-            <li>Integrals & area</li>
-            <li>Practice-driven exam prep</li>
-          </ul>
-        </div>
-
-        <div class="tile">
-          <div class="kicker">Economics</div>
-          <h3>Micro • Macro • business math support</h3>
-          <ul>
-            <li>Supply/demand & elasticity</li>
-            <li>Optimization (intro)</li>
-            <li>Graphs & interpretation</li>
-            <li>Problem sets + intuition</li>
-          </ul>
-        </div>
-
-        <div class="tile">
-          <div class="kicker">Other</div>
-          <h3>Tell me what you’re taking</h3>
-          <ul>
-            <li>Research methods / data literacy</li>
-            <li>Excel/Sheets help for assignments</li>
-            <li>Study systems & exam planning</li>
-            <li>General quantitative support</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- HOW IT WORKS -->
-    <section id="how" class="section card section-card">
-      <div class="section-title">
-        <h2>How it works</h2>
-        <p>Simple, practical, and focused</p>
-      </div>
-
-      <div class="grid-3">
-        <div class="tile">
-          <h3>1) Send a message</h3>
-          <ul>
-            <li>Course + what you’re working on</li>
-            <li>Your timeline (midterm/final?)</li>
-            <li>A couple times you’re free</li>
-          </ul>
-        </div>
-
-        <div class="tile">
-          <h3>2) We meet and work</h3>
-          <ul>
-            <li>We target your exact weak spots</li>
-            <li>Step-by-step solutions</li>
-            <li>Practice until it’s automatic</li>
-          </ul>
-        </div>
-
-        <div class="tile">
-          <h3>3) You leave with a plan</h3>
-          <ul>
-            <li>Next steps + practice problems</li>
-            <li>Study strategy (especially for ADHD)</li>
-            <li>Confidence + clarity</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- POPULAR COURSES -->
-    <section class="section card section-card">
-      <div class="section-title">
-        <h2>Popular course pages</h2>
-        <p>Quick landing pages for the most common UVic courses</p>
-      </div>
-
-      <div class="grid-3">
-        <div class="tile">
-          <div class="kicker">STAT 252</div>
-          <h3><a href="/stat-252-tutor-uvic">STAT 252 Tutor (UVic)</a></h3>
-          <ul>
-            <li>Hypothesis tests, CI’s, regression</li>
-            <li>Interpreting output + writing</li>
-          </ul>
-        </div>
-
-        <div class="tile">
-          <div class="kicker">MATH 151</div>
-          <h3><a href="/math-151-tutor-uvic">MATH 151 Tutor (UVic)</a></h3>
-          <ul>
-            <li>Limits, derivatives, integrals</li>
-            <li>Applications + exam practice</li>
-          </ul>
-        </div>
-
-        <div class="tile">
-          <div class="kicker">PSYC 300</div>
-          <h3><a href="/psych-300-statistics-tutor-uvic">PSYC 300 Statistics Tutor (UVic)</a></h3>
-          <ul>
-            <li>t-tests, ANOVA, correlation</li>
-            <li>Interpretation + APA-style writeups</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ (SEO) -->
-    <section id="faq" class="section card section-card">
-      <div class="section-title">
-        <h2>FAQ</h2>
-        <p>Quick answers</p>
-      </div>
-
-      <div class="faq">
-        <div class="qa">
-          <h4>What do you tutor?</h4>
-          <p>I tutor statistics, math, and related courses from Grade 10 through 3rd-year university. Popular UVic courses include STAT 252, PSYC 300 (statistics), and MATH 151.</p>
-        </div>
-
-        <div class="qa">
-          <h4>Where do sessions happen?</h4>
-          <p>I meet students in person at the UVic Library in Victoria, BC, and I also offer online sessions.</p>
-        </div>
-
-        <div class="qa">
-          <h4>What is your rate?</h4>
-          <p>$70 for a 55-minute session.</p>
-        </div>
-
-        <div class="qa">
-          <h4>Do you have experience supporting students with ADHD?</h4>
-          <p>Yes — I have special experience working with ADHD and can help with structure, pacing, and building confidence while learning.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- INTERNAL LINKS -->
-    <div class="card section-card section">
-      <div class="section-title">
-        <h2>Other tutoring I do</h2>
-        <p class="muted">Browse by course / audience</p>
-      </div>
-
-      <ul class="muted" style="margin:0; padding-left:18px;">
-        <li><a href="/stat-252-tutor-uvic">STAT 252 tutoring</a></li>
-        <li><a href="/psych-300-statistics-tutor-uvic">PSYC 300 (Statistics) tutoring</a></li>
-        <li><a href="/math-151-tutor-uvic">MATH 151 tutoring</a></li>
-        <li><a href="high-school-math-tutor-victoria">High school tutoring (Grades 10–12)</a></li>
-        <li><a href="#contact">Contact / booking</a></li>
-      </ul>
-    </div>
-
-    <!-- CONTACT -->
-    <section id="contact" class="card section-card section">
-      <div class="section-title">
-        <h2>Contact</h2>
-        <p>Send me a quick note and I’ll reply by email</p>
-      </div>
-
-      <div id="contact-status" class="flash" style="display:none;"></div>
+<div class="card"><div class="kicker">One-on-one tutoring · Victoria, BC</div>
+<h1>Math and statistics tutoring for UVic students</h1>
+<p style="line-height:1.55">I’ve tutored <strong style="color:#6ef3c5">more than 1,000 students</strong> across UVic’s STAT 252, MATH 151, MATH 120, MATH 109 and MATH 100 courses.</p><p>I’m Steve Hof. Bring me a question you got stuck on. We’ll find the step that tripped you up, work through it together on Zoom, then try a new example so you can see what you’ve learned.</p>
+<p>Starting STAT 252 after MATH 151? We can use your first week’s notes to practise turning business questions into statistics problems.</p>
+<a class="btn btn-primary" href="#contact">Request a Monday or evening time</a></div>
+<div class="card quick"><h2>One-on-one tutoring on Zoom</h2><p><strong>$70</strong> per 55-minute Zoom session<br><strong>$630</strong> for 10 prepaid Zoom sessions</p>
+<div style="border-left:3px solid #6ef3c5;padding:4px 14px;margin:18px 0;line-height:1.65"><strong>Zoom availability · Victoria time</strong><br><strong style="display:block;margin-top:8px">Mondays · Weekly sessions</strong>9, 10 or 11 am<br>1, 2, 3 or 4 pm
+<p style="margin:8px 0"><strong>Evenings · Tuesday and Thursday</strong><br>6:30 or 7:30 pm<br>Friday and Saturday at 6:30 or 7:30 pm by request.</p>
+<p style="margin:6px 0">Each session lasts 55 minutes. Send two times that work for you and I’ll confirm availability by email.</p></div>
+<details style="margin:12px 0;line-height:1.6"><summary style="cursor:pointer">In person at UVic · $95 on Mondays</summary><p>I offer a limited number of 55-minute sessions at the UVic Library on Mondays by request. I’ll confirm campus times separately. All evening sessions are on Zoom.</p></details>
+<p>Pay by e-transfer or cash before or immediately after we meet. Please give at least 24 hours’ notice to cancel.</p>
+<a class="btn" href="mailto:steven.hof@icloud.com">Email Steve directly</a></div></section>
+<section id="what" class="section card section-card"><h2>What we can work on</h2><div class="grid-3">
+<div class="tile"><h3>STAT 252</h3><p>Choose a statistical method, check your assumptions and turn the result into a business recommendation.</p><a href="/stat-252-tutor-uvic">Explore STAT 252</a></div>
+<div class="tile"><h3>MATH 151</h3><p>Decide when order matters in a counting problem and build a probability model from a word problem.</p><a href="/math-151-tutor-uvic">Explore MATH 151</a></div>
+<div class="tile"><h3>MATH 120</h3><p>Practise factoring, work with functions and connect an equation to its graph.</p><a href="#contact" data-course="MATH 120">Ask about MATH 120</a></div>
+<div class="tile"><h3>MATH 109</h3><p>Connect slopes on a graph to rates of change and work through your first limits step by step.</p><a href="#contact" data-course="MATH 109">Ask about MATH 109</a></div>
+<div class="tile"><h3>MATH 100</h3><p>Refresh your derivative rules and learn how to set up calculus problems from unfamiliar examples.</p><a href="#contact" data-course="MATH 100">Ask about MATH 100</a></div>
+</div></section>
+<section id="how" class="section card section-card"><h2>Your first session</h2>
+<p>Bring your syllabus and a recent question. We’ll choose a skill to practise together, then map out what to review before your next quiz. If classes haven’t started, we can use the time to refresh prerequisite skills.</p>
+<details id="faq"><summary>Can you help me stay organized if I have ADHD?</summary><p>Yes. I have experience supporting students with ADHD. We can break assignments into smaller steps and set manageable practice goals.</p></details>
+<details><summary>Do I have to commit to the semester?</summary><p>No. Start with one session. If you’d like a weekly time, send me a couple of options that fit your timetable.</p></details></section>
+<section id="contact" class="card section-card section"><h2>Ask about a session</h2><p>Include your course, two times that work and whether you’d like to meet once or weekly. I’ll reply by email to confirm availability.</p>
+<div id="contact-status" class="flash" style="display:none;"></div>
 
       <form class="contact-form" action="/contact" method="post">
         <!-- Honeypot (spam trap): should stay empty -->
@@ -712,19 +445,19 @@
         <div class="grid-2">
           <div class="field">
             <label for="subject">Subject (optional)</label>
-            <input id="subject" name="subject" type="text" placeholder="e.g., STAT 252 midterm help" />
+            <input id="subject" name="subject" type="text" placeholder="e.g., Weekly STAT 252 sessions" />
           </div>
 
           <div class="field">
             <label for="course">Course (optional)</label>
-            <input id="course" name="course" type="text" placeholder="e.g., STAT 252, MATH 151, PSYC 300" />
+            <input id="course" name="course" type="text" placeholder="e.g., STAT 252 or MATH 109" />
           </div>
         </div>
 
         <div class="field">
           <label for="message">Message</label>
           <textarea id="message" name="message" rows="5" required
-            placeholder="Tell me what you're working on, your timeline, and a couple times you're free."></textarea>
+            placeholder="I’d like to meet weekly on Zoom. Monday at 10 am or 2 pm works for me."></textarea>
         </div>
 
         <button class="btn btn-primary" type="submit">Send message</button>
@@ -753,5 +486,22 @@
       }
     }
   </script>
-</body>
+<script>
+document.querySelectorAll('[data-course]').forEach(a=>a.onclick=()=>document.querySelector('#course').value=a.dataset.course);
+const contact=document.querySelector('form');
+if(!liveSite){
+ contact.addEventListener('submit',e=>e.preventDefault());
+ const b=contact.querySelector('button'); b.disabled=true;b.textContent='Preview only · sending disabled';
+ document.querySelectorAll('a[href^="/"]').forEach(a=>a.href=a.getAttribute('href').replace('/#','index.html#').replace(/^\/(.+)$/, '$1.html'));
+}else{
+ contact.addEventListener('submit',()=>{try{if(contact.elements.website.value.trim())return;sessionStorage.setItem('tutorAttempt',String(Date.now()))}catch{}});
+ if(params.has('sent')){
+ try{
+ const t=Number(sessionStorage.getItem('tutorAttempt'));sessionStorage.removeItem('tutorAttempt');
+ if(params.get('sent')==='1' && t>0 && Date.now()-t<600000)gtag('event','generate_lead',{method:'contact_form'});
+ }catch{}
+ }
+ document.querySelectorAll('a[href^="mailto:"]').forEach(a=>a.addEventListener('click',()=>gtag('event','email_click')));
+}
+</script></body>
 </html>
